@@ -27,7 +27,7 @@
 
 ## Kurulum & Gereksinimler
 
-1. Yukarıdaki **[Windows için İndir](https://github.com/emirhanuzgun/danteclient-web/releases/latest/download/Dante-Client.Setup.exe)** bağlantısından kurulum dosyasını indir.
+1. Yukarıdaki **[Windows için İndir](https://github.com/emirhanuzgun/danteclient-web/releases/latest/download/DanteClient-Setup.exe)** bağlantısından kurulum dosyasını indir.
 2. **Java 21+** (Eclipse Adoptium önerilir) kurulu olmalıdır. Bilgisayarında Java yoksa launcher açılışta seni doğrudan indirme sayfasına yönlendirir.
 3. Kurulumu çalıştır ve oyuna başla.
 
