@@ -2,7 +2,7 @@
 
 # DANTECLIENT
 
-**Otomatik Fabric + Sodium optimizasyonu, dahili Modrinth yöneticisi ve Ely.by pelerin sistemiyle yüksek performanslı Minecraft launcher.**
+**Otomatik Fabric + Sodium optimizasyonu, Modrinth & CurseForge yöneticisi ve Ely.by pelerin sistemiyle yüksek performanslı Minecraft launcher.**
 
 [![Son Sürüm](https://img.shields.io/github/v/release/emirhanuzgun/danteclient-web?label=S%C3%BCr%C3%BCm&color=c084fc&style=for-the-badge)](https://github.com/emirhanuzgun/danteclient-web/releases/latest)
 [![İndirmeler](https://img.shields.io/github/downloads/emirhanuzgun/danteclient-web/total?label=%C4%B0ndirme&color=38bdf8&style=for-the-badge)](https://github.com/emirhanuzgun/danteclient-web/releases)
@@ -17,7 +17,10 @@
 ## Öne Çıkan Özellikler
 
 * **Otomatik Performans Paketi:** Seçtiğin sürüme uyumlu **Fabric Loader**, **Sodium**, **Lithium** ve **FerriteCore** otomatik kurulur; harici ekran kartı otomatik atanır.
-* **Dahili Modrinth & Sürükle-Bırak:** Uyumlu Fabric modlarını bağımlılıklarıyla tek tıkla indir, aç/kapa veya yerel `.jar` dosyalarını doğrudan pencereye sürükle.
+* **Modrinth & CurseForge Entegrasyonu:** Modları, shaderları ve kaynak paketlerini tek tıkla hem **Modrinth** hem de **CurseForge** üzerinden ara, zorunlu bağımlılıklarıyla kur, aç/kapa veya yerel dosyaları sürükle-bırak ile ekle.
+* **Birleşik İçerik Yöneticisi & Kategoriler:** Mod, shader ve kaynak paketi yönetimi tek sekmede toplandı; kategori filtreleri, indirme sayıları ve ikonlu kart görünümü sunar.
+* **Akıllı Iris Shaders Uyarısı:** İlk kez shader kurduğunda profilde **Iris Shaders** kurulu değilse tek tıkla otomatik kurulum seçeneği sunar.
+* **Hızlı Sunucu Girişi (Direct Launch):** Ana ekrana favori sunucularını ekleyip sunucu listesine girmeden doğrudan sunucuya bağlanarak oyunu başlat.
 * **Çoklu Profil & Veri Aktarımı:** Farklı sürümler ve mod paketleri için izole profiller oluştur, tek tıkla **Profil Onar** veya eski `.minecraft` dünyalarını ve sunucularını aktar.
 * **Canlı Ayarlar & RAM Önerici:** FOV, chunk mesafesi ve hazır FPS profillerini oyuna girmeden ayarla; donanımına göre ideal bellek aralığını gör.
 * **Ely.by & Özel Pelerin Sistemi:** Ely.by hesabınla giriş yapıp pelerinini seç; gerekli yapılandırma oyun başlarken otomatik uygulanır.
