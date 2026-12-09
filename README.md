@@ -8,7 +8,7 @@
 [![İndirmeler](https://img.shields.io/github/downloads/emirhanuzgun/danteclient-web/total?label=%C4%B0ndirme&color=38bdf8&style=for-the-badge)](https://github.com/emirhanuzgun/danteclient-web/releases)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(x64)-18181b?style=for-the-badge)
 
-### [Windows için İndir (Dante-Client.Setup.exe)](https://github.com/emirhanuzgun/danteclient-web/releases/latest/download/Dante-Client.Setup.exe)
+### [Windows için İndir (Dante-Client.Setup.exe)](https://github.com/emirhanuzgun/danteclient-web/releases/latest/download/DanteClient-Setup.exe)
 
 </div>
 
