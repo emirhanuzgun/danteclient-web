@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DanteClient — Hafif, Yüksek FPS ve Ücretsiz Pelerin Destekli Minecraft Launcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Üst Menü ve Mobil Çekmece -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">D</span>
+        <span class="brand-name">DANTE<span class="accent">CLIENT</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana Menü">
+        <a href="#vitrin">Arayüz</a>
+        <a href="#mimari">Özellikler</a>
+        <a href="#pelerinler">Pelerinler</a>
+        <a href="#guncellemeler">Yama Notları</a>
+        <a href="#sss">SSS</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://github.com/emirhanuzgun/danteclient-web"
+          class="github-icon-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub Deposu"
+          title="GitHub Deposu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
+          </svg>
+        </a>
+
+        <a
+          href="https://github.com/emirhanuzgun/danteclient-web/releases/latest"
+          id="navDownload"
+          class="btn btn-primary"
+        >
+          <span>İndir</span>
+          <span class="ver-chip" id="navVer">v1.0.7</span>
+        </a>
+
+        <button
+          type="button"
+          id="mobileMenuBtn"
+          class="mobile-menu-btn"
+          aria-label="Menüyü aç"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span class="hamburger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobil Navigasyon Çekmecesi (< 940px) -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobil Menü" aria-hidden="true">
+      <div class="mobile-nav-wrap">
+        <div class="container mobile-nav-inner">
+          <a href="#vitrin" class="mobile-nav-link">
+            <span class="mobile-nav-index">01</span>
+            <span>Arayüz</span>
+          </a>
+          <a href="#mimari" class="mobile-nav-link">
+            <span class="mobile-nav-index">02</span>
+            <span>Özellikler</span>
+          </a>
+          <a href="#pelerinler" class="mobile-nav-link">
+            <span class="mobile-nav-index">03</span>
+            <span>Pelerinler</span>
+          </a>
+          <a href="#guncellemeler" class="mobile-nav-link">
+            <span class="mobile-nav-index">04</span>
+            <span>Yama Notları</span>
+          </a>
+          <a href="#sss" class="mobile-nav-link">
+            <span class="mobile-nav-index">05</span>
+            <span>SSS</span>
+          </a>
+          <a
+            href="https://github.com/emirhanuzgun/danteclient-web"
+            class="mobile-nav-link mobile-nav-github"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="mobile-nav-index">GH</span>
+            <span>GitHub Deposu ›</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Alanı -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="eyebrow">ELECTRON // FABRIC + SODIUM // WINDOWS x64</div>
+          <h1>
+            DanteClient — Hafif, Yüksek FPS ve
+            <span class="accent-text">Ücretsiz Pelerin Destekli</span>
+            Launcher.
+          </h1>
+        </div>
+
+        <div class="hero-right">
+          <p class="hero-desc">
+            Gereksiz reklam ve arka plan yükü olmadan saf performans. Hazır Sodium optimizasyonu, dahili Modrinth & CurseForge arama motoru, Ely.by skin/pelerin desteği ve otomatik GitHub güncellemeleri tek bir keskin arayüzde.
+          </p>
+
+          <div class="hero-cta">
+            <a
+              href="https://github.com/emirhanuzgun/danteclient-web/releases/latest"
+              id="heroDownload"
+              class="btn btn-primary btn-lg"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3 5.45L10.94 4.35V11.4H3V5.45ZM11.82 4.22L21 2.95V11.4H11.82V4.22ZM3 12.28H10.94V19.35L3 18.25V12.28ZM11.82 12.28H21V20.75L11.82 19.48V12.28Z"/>
+              </svg>
+              <span>Windows İçin İndir</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+                <path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+
+            <div class="cta-meta">
+              <span id="releaseMeta">Windows 10 / 11 (x64) • Ücretsiz</span>
+              <a
+                href="https://github.com/emirhanuzgun/danteclient-web/releases"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Tüm sürümler ›
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gerçek Electron Uygulaması Vitrin Alanı -->
+    <section class="showcase" id="vitrin">
+      <div class="container">
+        <div class="window-shell">
+          <div class="window-glow" aria-hidden="true"></div>
+
+            <div class="window-viewport" id="launcherViewport">
+              <div class="viewport-placeholder" aria-hidden="true">
+                <div class="placeholder-badge">PREVIEW // STANDBY</div>
+                <p class="placeholder-title">DanteClient Arayüz Önizlemesi Bekleniyor</p>
+                <code class="placeholder-path">assets/launcher-preview.png</code>
+              </div>
+
+              <img
+                id="launcherPreviewImg"
+                src="assets/launcher-preview.png"
+                alt="DanteClient Arayüzü"
+                class="launcher-screenshot"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.parentElement.classList.remove('is-loaded')"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teknik Özellik Blokları -->
+    <section class="section" id="mimari">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">01 // TEKNİK MİMARİ</span>
+          <h2>Sadeleştirilmiş Performans Yığını</h2>
+          <p>Her modül yalnızca FPS artışı, hızlı mod kurulumu ve sorunsuz çok oyunculu erişim için tasarlandı.</p>
+        </div>
+
+        <div class="tech-console">
+          <div class="tech-tabs" role="tablist" aria-label="Teknik Modüller">
+            <button
+              type="button"
+              class="tab-btn active"
+              data-tab="engine"
+              role="tab"
+              aria-selected="true"
+            >
+              <span class="tab-index">01</span>
+              <span class="tab-label">Fabric + Sodium Motoru</span>
+            </button>
+
+            <button
+              type="button"
+              class="tab-btn"
+              data-tab="mods"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="tab-index">02</span>
+              <span class="tab-label">Modrinth & CurseForge Arama</span>
+            </button>
+
+            <button
+              type="button"
+              class="tab-btn"
+              data-tab="multiplayer"
+              role="tab"
+              aria-selected="false"
+            >
+              <span class="tab-index">03</span>
+              <span class="tab-label">Ely.by & Aternos Desteği</span>
+            </button>
+          </div>
+
+          <div class="tech-panels">
+            <!-- Panel 1 -->
+            <div class="tab-content active" id="panel-engine" role="tabpanel">
+              <div class="spec-grid">
+                <div class="spec-main">
+                  <span class="spec-kicker">RENDER & PERFORMANS</span>
+                  <h3>Fabric + Sodium Ön Ayarlı Kurulum</h3>
+                  <p>
+                    Profil oluşturduğun anda modern render motoru Sodium ve eşlikçi DanteClient HUD modülleri uyumlu sürümle hazırlanır. Düşük donanımlı sistemlerde bile yüksek ve stabil kare hızı alırsın.
+                  </p>
+                  <ul class="spec-list">
+                    <li>Otomatik Java ve RAM yönetimi ile hızlı başlatma</li>
+                    <li>Çoklu profil desteği ve profil bazlı oynama süresi takibi</li>
+                    <li>GitHub Releases üzerinden arka planda otomatik güncelleme</li>
+                  </ul>
+                </div>
+
+                <div class="spec-metrics">
+                  <div class="metric-row">
+                    <span>MOD YÜKLEYİCİ</span>
+                    <strong>Fabric Loader</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>RENDER MOTORU</span>
+                    <strong>Sodium + Iris Uyumlu</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>GÜNCELLEME</span>
+                    <strong>electron-updater (Otomatik)</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>HEDEF SİSTEM</span>
+                    <strong>Windows 10 / 11 (x64)</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2 -->
+            <div class="tab-content" id="panel-mods" role="tabpanel">
+              <div class="spec-grid">
+                <div class="spec-main">
+                  <span class="spec-kicker">DAHİLİ MOD YÖNETİCİSİ</span>
+                  <h3>Tek Pencereden Modrinth & CurseForge</h3>
+                  <p>
+                    Tarayıcıda <code>.jar</code> dosyası arama ve sürüm çakışması yaşama derdi biter. Seçtiğin profilin Minecraft sürümüne uygun modları launcher içinden anında arayıp tek tıkla kurarsın.
+                  </p>
+                  <ul class="spec-list">
+                    <li>Modrinth ve CurseForge depolarında anlık arama</li>
+                    <li>Profil sürümüne göre otomatik uyumluluk filtreleme</li>
+                    <li>Tek tıkla mod aktifleştirme, devre dışı bırakma ve kaldırma</li>
+                  </ul>
+                </div>
+
+                <div class="spec-metrics">
+                  <div class="metric-row">
+                    <span>KAYNAKLAR</span>
+                    <strong>Modrinth + CurseForge API</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>KURULUM</span>
+                    <strong>Tek Tık / Doğrudan Profil Klasörü</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>EŞLİKÇİ MOD</span>
+                    <strong>DanteClient HUD</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>İZOLASYON</span>
+                    <strong>Profil Bazlı Klasör Yapısı</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3 -->
+            <div class="tab-content" id="panel-multiplayer" role="tabpanel">
+              <div class="spec-grid">
+                <div class="spec-main">
+                  <span class="spec-kicker">ÇOK OYUNCULU & KOZMETİK</span>
+                  <h3>Ely.by, Offline & Aternos Uyumluluğu</h3>
+                  <p>
+                    Çevrimdışı hesap veya Ely.by kimlik doğrulaması ile doğrudan sunuculara katıl. Önceden yapılandırılmış CustomSkinLoader sayesinde özel skin ve pelerinlerin Aternos dahil desteklenen sunucularda görünür.
+                  </p>
+                  <ul class="spec-list">
+                    <li>Offline ve Ely.by hesapları arasında hızlı geçiş</li>
+                    <li>Aternos sunucuları için hazır CustomSkinLoader yapılandırması</li>
+                    <li>Discord Rich Presence ile aktif oyun ve sunucu durumu</li>
+                  </ul>
+                </div>
+
+                <div class="spec-metrics">
+                  <div class="metric-row">
+                    <span>HESAP DESTEĞİ</span>
+                    <strong>Ely.by & Offline</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>SKIN / PELERİN</span>
+                    <strong>CustomSkinLoader + 3D Önizleme</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>SUNUCU UYUMU</span>
+                    <strong>Aternos & Özel Sunucular</strong>
+                  </div>
+                  <div class="metric-row">
+                    <span>ENTEGRASYON</span>
+                    <strong>Discord Rich Presence</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Canlı Supabase Pelerin Kataloğu -->
+    <section class="section" id="pelerinler">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-tag">KOZMETİK VİTRİNİ</span>
+            <h2>Canlı Pelerin Kataloğu</h2>
+            <p>Supabase veritabanından anlık çekilen ücretsiz pelerinler. Launcher içindeki 3D önizleyici ile seçip tek tıkla kuşanabilirsin.</p>
+          </div>
+          <div class="catalog-note">64×32 & 64×64 HD DESTEKLİ</div>
+        </div>
+
+        <div class="cape-gallery" id="capeGallery">
+          <div class="cape-card">
+            <span>Pelerin kataloğu yükleniyor...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Son Sürüm & Yama Notları -->
+    <section class="section" id="guncellemeler">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">SÜRÜM GÜNLÜĞÜ</span>
+          <h2>Son Güncelleme & Yama Notları</h2>
+          <p>GitHub Releases üzerinden otomatik çekilen en güncel sürüm kaydı.</p>
+        </div>
+
+        <article class="changelog-card">
+          <div class="changelog-head">
+            <div>
+              <h3 id="changelogTitle">DanteClient Güncel Sürüm</h3>
+              <span class="changelog-date" id="changelogDate">Yayın tarihi yükleniyor...</span>
+            </div>
+            <a
+              href="https://github.com/emirhanuzgun/danteclient-web/releases"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Releases ›
+            </a>
+          </div>
+          <div class="changelog-body" id="changelogBody">
+            En son sürüm notları GitHub üzerinden alınıyor...
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sık Sorulan Sorular -->
+    <section class="section" id="sss">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="section-tag">BİLGİLENDİRME</span>
+          <h2>Sık Sorulan Sorular</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>DanteClient tamamen ücretsiz mi?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Evet. Performans optimizasyonları, dahili Modrinth/CurseForge araması, HUD modülleri ve pelerin kataloğu tamamen ücretsizdir.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Windows SmartScreen uyarısı çıkarsa ne yapmalıyım?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Bağımsız bir geliştirici projesi olduğu için ilk kurulumda "Ek bilgi > Yine de çalıştır" adımı gerekebilir. Tüm kurulum paketleri doğrudan GitHub Releases üzerinden dağıtılır.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Ely.by skin ve pelerinleri Aternos sunucularında görünür mü?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Evet. Dahili CustomSkinLoader yapılandırması sayesinde Aternos ve desteklenen çevrimdışı sunucularda skin ve pelerinlerin otomatik olarak yüklenir.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alt İndirme Şeridi -->
+    <section class="section bottom-cta">
+      <div class="container">
+        <div class="cta-bar">
+          <div>
+            <span class="section-tag">KURULUMA HAZIR</span>
+            <h2>DanteClient'i Şimdi İndir</h2>
+            <p id="bottomMeta">Windows 10 / 11 (x64) • Ücretsiz</p>
+          </div>
+          <a
+            href="https://github.com/emirhanuzgun/danteclient-web/releases/latest"
+            id="bottomDownload"
+            class="btn btn-primary btn-lg"
+          >
+            <span>Windows İçin İndir</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sade Footer Şeridi -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span class="footer-brand">DANTECLIENT</span>
+        <span class="footer-ver" id="floatingVersion">v1.0.7</span>
+        <span class="footer-sep">/</span>
+        <span>Emirhan ÜZGÜN • Mojang AB ile resmi bir bağlantısı yoktur.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/emirhanuzgun/danteclient-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/emirhanuzgun/danteclient-web/releases" target="_blank" rel="noopener noreferrer">Sürümler</a>
+        <a href="https://github.com/emirhanuzgun/danteclient-web/issues" target="_blank" rel="noopener noreferrer">Hata Bildir</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
