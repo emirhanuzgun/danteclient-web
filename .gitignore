@@ -1,0 +1,9 @@
+# Yapay zeka ajan ve skill klasörleri
+.agent/
+.agents/
+.claude/
+.codex/
+.gemini/
+.impeccable/
+PRODUCT.md
+DESIGN.md
