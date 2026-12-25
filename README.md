@@ -4,9 +4,9 @@
 
 **Sıfır yük, maksimum FPS. Otomatik Fabric optimizasyon paketi, Modrinth & CurseForge yöneticisi ve dahili DanteCore moduyla modern Minecraft launcher.**
 
-[![Son Sürüm](https://img.shields.io/github/v/release/emirhanuzgun/danteclient-web?label=S%C3%BCr%C3%BCm&color=c084fc&style=for-the-badge)](https://github.com/emirhanuzgun/danteclient-web/releases/latest)
-[![İndirmeler](https://img.shields.io/github/downloads/emirhanuzgun/danteclient-web/total?label=%C4%B0ndirme&color=00f2ff&style=for-the-badge)](https://github.com/emirhanuzgun/danteclient-web/releases)
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-18181b?style=for-the-badge)
+[![Son Sürüm](https://img.shields.io/github/v/release/emirhanuzgun/danteclient-web?label=S%C3%BCr%C3%BCm&style=flat-square&labelColor=111114&color=c084fc)](https://github.com/emirhanuzgun/danteclient-web/releases/latest)
+[![İndirmeler](https://img.shields.io/github/downloads/emirhanuzgun/danteclient-web/total?label=%C4%B0ndirme&style=flat-square&labelColor=111114&color=00f2ff)](https://github.com/emirhanuzgun/danteclient-web/releases)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-27272a?style=flat-square&labelColor=111114)
 
 [**Windows için İndir (.exe)**](https://github.com/emirhanuzgun/danteclient-web/releases/latest/download/DanteClient-Setup.exe) · [**Web Sitesi**](https://danteclient-web.vercel.app) · [**Sürüm Notları**](https://github.com/emirhanuzgun/danteclient-web/releases) · [**Hata Bildir**](https://github.com/emirhanuzgun/danteclient-web/issues)
 
@@ -18,9 +18,23 @@
 
 ---
 
-## Neden DanteClient?
+## Standart Launcher vs DanteClient
 
-| Kategori | Özellikler |
+| Özellik | Standart Launcher | DanteClient |
+| :--- | :---: | :---: |
+| Otomatik Fabric + FPS Optimizasyon Paketi | — | **✓** |
+| Dahili Oyun İçi Menü, HUD & Pelerin Sistemi (**DanteCore**) | — | **✓** |
+| Modrinth & CurseForge Tek Tıkla Kurulum / SHA-1 Güncelleme | — | **✓** |
+| Otomatik GPU Önceliği, G1GC & Yüksek İşlem Önceliği | — | **✓** |
+| Akıllı Çökme Analizcisi & Tek Tıkla Profil Onarımı | — | **✓** |
+| Ana Ekrandan Doğrudan Sunucuya Giriş (Quick Play) | — | **✓** |
+| Reklamsız, Hafif Arayüz & Otomatik Launcher Gizleme | — | **✓** |
+
+---
+
+## Öne Çıkan Özellikler
+
+| Kategori | Detaylar |
 | :--- | :--- |
 | **Otomatik FPS Paketi** | Seçtiğin sürüme uyumlu **Fabric Loader**, **Sodium**, **Lithium**, **FerriteCore**, **Entity Culling**, **ImmediatelyFast** ve uyumlu sürümlerde **ModernFix** tek tıkla kurulur. |
 | **Sistem & JVM Optimizasyonu** | Lag spike önleyici **G1GC JVM argümanları**, otomatik **Yüksek Performans GPU** ataması, **Yüksek İşlem Önceliği** ve RAM tasarrufu için otomatik launcher gizleme. |
@@ -44,6 +58,16 @@
 
 > [!IMPORTANT]
 > **Windows SmartScreen Uyarısı:** Bağımsız bir geliştirici projesi olduğu için ücretli dijital imza sertifikası bulunmamaktadır. Kurulumda *"Windows kişisel bilgisayarınızı korudu"* uyarısı çıkarsa **Ek bilgi → Yine de çalıştır** adımıyla devam edebilirsin.
+
+---
+
+## Yol Haritası
+
+- [x] **`v1.1.0`** — Dahili DanteCore (`26.3`), OG Pelerin ve otomatik güncelleyici
+- [x] Sürüm bazlı dinamik mod yönetimi (`bundled-mods/<sürüm>`)
+- [ ] Minecraft `26.4` ve çoklu sürüm **DanteCore** desteği
+- [ ] Launcher güncellemesi gerektirmeyen uzaktan mod manifesti
+- [ ] Gelişmiş arkadaşlık ve sosyal sistem iyileştirmeleri
 
 ---
 
