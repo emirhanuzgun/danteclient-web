@@ -6,11 +6,15 @@
   <meta name="theme-color" content="#09090b" />
   <meta name="description" content="DanteClient: Fabric, Sodium ve akıcı mod yönetimiyle Minecraft için hafif ve ücretsiz Windows launcher." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://danteclient-web.vercel.app/" />
   <meta property="og:title" content="DanteClient — Sıfır Yük. Maksimum FPS." />
   <meta property="og:description" content="Minecraft için hafif ve ücretsiz launcher. Fabric performans paketi, kolay mod yönetimi ve 3D pelerin desteği." />
-  <meta property="og:image" content="https://emirhanuzgun.github.io/danteclient-web/assets/launcher-preview.png" />
+  <meta property="og:image" content="https://danteclient-web.vercel.app/assets/launcher-preview.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://emirhanuzgun.github.io/danteclient-web/assets/launcher-preview.png" />
+  <meta name="twitter:title" content="DanteClient — Sıfır Yük. Maksimum FPS." />
+  <meta name="twitter:description" content="Minecraft için hafif ve ücretsiz launcher. Fabric performans paketi, kolay mod yönetimi ve 3D pelerin desteği." />
+  <meta name="twitter:image" content="https://danteclient-web.vercel.app/assets/launcher-preview.png" />
+
   <title>DanteClient — Sıfır Yük. Maksimum FPS.</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23fff'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='central' text-anchor='middle' fill='%2309090b' font-family='Arial,sans-serif' font-size='48' font-weight='800'%3ED%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,7 +33,7 @@
         <a href="https://github.com/emirhanuzgun/danteclient-web" class="github-icon-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub deposu">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
         </a>
-        <a href="https://github.com/emirhanuzgun/danteclient-web/releases/latest" id="navDownload" class="btn btn-nav"><span>İndir</span><span class="ver-chip" id="navVer">v1.0.7</span></a>
+        <a href="https://github.com/emirhanuzgun/danteclient-web/releases/latest" id="navDownload" class="btn btn-nav"><span>İndir</span><span class="ver-chip" id="navVer">v1.2.0</span></a>
         <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileNav"><span></span><span></span></button>
       </div>
     </div>
@@ -48,7 +52,7 @@
           <a href="https://github.com/emirhanuzgun/danteclient-web/releases/latest" id="heroDownload" class="btn btn-download">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 20h14"/></svg><span>Windows için indir</span><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
           </a>
-          <div class="download-meta"><span id="releaseMeta">v1.0.7 · Windows 10 / 11 (x64)</span><span class="meta-separator">·</span><span>Java 21+</span></div>
+          <div class="download-meta"><span id="releaseMeta">v1.2.0 · Windows 10 / 11 (x64)</span><span class="meta-separator">·</span><span>Otomatik Java</span></div>
           <a class="smartscreen-link" href="#faq-smartscreen">Windows SmartScreen hakkında <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -117,14 +121,14 @@
         <div class="faq-list">
           <div class="faq-item"><h3><button type="button" class="faq-question" id="faq-free-button" aria-expanded="false" aria-controls="faq-free"><span>DanteClient tamamen ücretsiz mi?</span><span class="faq-icon" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-free" role="region" aria-labelledby="faq-free-button" hidden><p>Evet. Performans optimizasyonları, dahili Modrinth ve CurseForge araması, launcher özellikleri ve pelerin kataloğu ücretsizdir.</p></div></div>
           <div class="faq-item" id="faq-smartscreen"><h3><button type="button" class="faq-question" id="faq-smartscreen-button" aria-expanded="false" aria-controls="faq-smartscreen-answer"><span>Windows SmartScreen uyarısı çıkarsa ne yapmalıyım?</span><span class="faq-icon" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-smartscreen-answer" role="region" aria-labelledby="faq-smartscreen-button" hidden><p>Proje bağımsız geliştirildiği için ücretli dijital imza sertifikası bulunmuyor. Uyarı ekranında <strong>Ek bilgi → Yine de çalıştır</strong> adımlarıyla devam edebilirsin. Kurulum dosyaları GitHub Releases üzerinden dağıtılır.</p></div></div>
-          <div class="faq-item"><h3><button type="button" class="faq-question" id="faq-java-button" aria-expanded="false" aria-controls="faq-java"><span>Java 21 kurmam gerekiyor mu?</span><span class="faq-icon" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-java" role="region" aria-labelledby="faq-java-button" hidden><p>Evet, Minecraft’ı çalıştırmak için Java 21 veya üzeri gerekir. Java yüklü değilse launcher açılışta seni indirme sayfasına yönlendirir. Eclipse Adoptium önerilir.</p></div></div>
+          <div class="faq-item"><h3><button type="button" class="faq-question" id="faq-java-button" aria-expanded="false" aria-controls="faq-java"><span>Java kurmam gerekiyor mu?</span><span class="faq-icon" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-java" role="region" aria-labelledby="faq-java-button" hidden><p>Hayır. Seçtiğin Minecraft sürümüne göre gereken Java sürümü (17, 21 veya 25) sisteminde yoksa launcher tarafından otomatik olarak indirilir ve kurulur.</p></div></div>
           <div class="faq-item"><h3><button type="button" class="faq-question" id="faq-cape-button" aria-expanded="false" aria-controls="faq-cape"><span>Ely.by pelerinleri Aternos sunucularında görünür mü?</span><span class="faq-icon" aria-hidden="true"></span></button></h3><div class="faq-answer" id="faq-cape" role="region" aria-labelledby="faq-cape-button" hidden><p>Dahili CustomSkinLoader yapılandırması, Ely.by pelerinlerini Aternos dahil desteklenen çevrimdışı sunucularda gösterir.</p></div></div>
         </div>
       </div>
     </section>
     <section class="bottom-cta"><div class="container"><div class="cta-bar"><div><p class="section-kicker">OYUNA HAZIRSIN</p><h2>DanteClient’i indir.</h2><p id="bottomMeta">Windows 10 / 11 (x64) · Ücretsiz</p></div><a href="https://github.com/emirhanuzgun/danteclient-web/releases/latest" id="bottomDownload" class="btn btn-download"><span>Windows için indir</span><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></div></section>
   </main>
-  <footer class="footer"><div class="container footer-inner"><div class="footer-meta"><span class="footer-brand">DANTECLIENT</span><span class="footer-ver" id="floatingVersion">v1.0.7</span><span>Bağımsız bir Minecraft launcher projesidir; Mojang AB veya Microsoft ile resmi bağlantısı yoktur.</span></div><div class="footer-links"><a href="https://github.com/emirhanuzgun/danteclient-web" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/emirhanuzgun/danteclient-web/releases" target="_blank" rel="noopener noreferrer">Sürümler</a><a href="https://github.com/emirhanuzgun/danteclient-web/issues" target="_blank" rel="noopener noreferrer">Hata bildir</a></div></div></footer>
+  <footer class="footer"><div class="container footer-inner"><div class="footer-meta"><span class="footer-brand">DANTECLIENT</span><span class="footer-ver" id="floatingVersion">v1.2.0</span><span>Bağımsız bir Minecraft launcher projesidir; Mojang AB veya Microsoft ile resmi bağlantısı yoktur.</span></div><div class="footer-links"><a href="https://github.com/emirhanuzgun/danteclient-web" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/emirhanuzgun/danteclient-web/releases" target="_blank" rel="noopener noreferrer">Sürümler</a><a href="https://github.com/emirhanuzgun/danteclient-web/issues" target="_blank" rel="noopener noreferrer">Hata bildir</a></div></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
