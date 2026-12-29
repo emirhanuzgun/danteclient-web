@@ -1,3 +1,7 @@
+<p align="right">
+  <b>TR</b> | <a href="README.en.md">EN</a>
+</p>
+
 <div align="center">
 
 # DANTECLIENT
@@ -9,7 +13,7 @@ Otomatik performans optimizasyonu, Modrinth & CurseForge yöneticisi ve dahili D
 [![İndirmeler](https://img.shields.io/github/downloads/emirhanuzgun/danteclient-web/total?label=%C4%B0ndirme&style=flat-square&labelColor=111114&color=00f2ff)](https://github.com/emirhanuzgun/danteclient-web/releases)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-27272a?style=flat-square&labelColor=111114)
 
-[**Windows için İndir (.exe)**](https://github.com/emirhanuzgun/danteclient-web/releases/latest/download/DanteClient-Setup.exe) · [**Web Sitesi**](https://danteclient-web.vercel.app) · [**Sürüm Notları**](https://github.com/emirhanuzgun/danteclient-web/releases) · [**Hata Bildir**](https://github.com/emirhanuzgun/danteclient-web/issues)
+[**Windows için İndir (Son Sürüm)**](https://github.com/emirhanuzgun/danteclient-web/releases/latest) · [**Web Sitesi**](https://danteclient-web.vercel.app) · [**Sürüm Notları**](https://github.com/emirhanuzgun/danteclient-web/releases) · [**Hata Bildir**](https://github.com/emirhanuzgun/danteclient-web/issues)
 
 <br />
 
@@ -37,7 +41,7 @@ Otomatik performans optimizasyonu, Modrinth & CurseForge yöneticisi ve dahili D
 | Kategori | Detaylar |
 | :--- | :--- |
 | **Otomatik FPS & Sistem Optimizasyonu** | Sürümüne uyumlu performans paketi, lag spike önleyici G1GC argümanları, harici GPU ataması ve RAM tasarrufu için otomatik launcher gizleme varsayılan olarak çalışır. |
-| **DanteCore & Pelerin Sistemi** | Dahili oyun içi menü, HUD düzenleyici, **Ely.by** entegrasyonu ve presiz (`online-mode=false`) sunucularda çalışan özel pelerin desteği. |
+| **DanteCore & Pelerin Sistemi** | Dahili oyun içi menü, HUD düzenleyici, **Ely.by** entegrasyonu ve özel/bağımsız sunucularda çalışan özel pelerin desteği. |
 | **Modrinth & CurseForge** | İçerikleri tek tıkla ara, bağımlılıklarıyla kur, sürükle-bırak ile yerel `.jar`/`.zip` ekle ve SHA-1 kontrolüyle tek tıkla güncelle. |
 | **İçerik & Galeri Yönetimi** | Shaderlar, kaynak paketleri ve oyun içi (`F2`) ekran görüntüsü galerisi tek ekranda; tam ekran önizleme ve tek tıkla panoya kopyalama. |
 | **Hızlı Giriş & Çoklu Profil** | Ana ekrandan doğrudan sunucuya bağlanma (**Quick Play**), izole profiller, oynama süresi takibi ve eski `.minecraft` veri aktarımı. |
@@ -47,7 +51,7 @@ Otomatik performans optimizasyonu, Modrinth & CurseForge yöneticisi ve dahili D
 
 ## Hızlı Kurulum
 
-1. **[DanteClient-Setup.exe](https://github.com/emirhanuzgun/danteclient-web/releases/latest/download/DanteClient-Setup.exe)** dosyasını indir.
+1. **[Son Sürüm (Releases)](https://github.com/emirhanuzgun/danteclient-web/releases/latest)** sayfasından güncel `.exe` kurulum dosyasını indir.
 2. Kurulumu çalıştır ve launcher'ı aç.
 3. Hesabını bağla, sürümünü seç ve **Oyna** butonuna bas — optimizasyon paketi otomatik hazırlanır.
 
@@ -63,20 +67,23 @@ Otomatik performans optimizasyonu, Modrinth & CurseForge yöneticisi ve dahili D
 
 <details>
 <summary><b>Güncellemeleri nasıl alırım?</b></summary>
-<br />
-DanteClient dahili otomatik güncelleyiciye sahiptir. Yeni sürüm yayınlandığında arka planda indirilir ve tek tıkla kurulur; tüm sürümlere <a href="https://github.com/emirhanuzgun/danteclient-web/releases">Releases</a> sayfasından da ulaşabilirsin.
+
+DanteClient dahili otomatik güncelleyiciye sahiptir. Yeni sürüm yayınlandığında arka planda indirilir ve tek tıkla kurulur; tüm sürümlere [Releases](https://github.com/emirhanuzgun/danteclient-web/releases) sayfasından da ulaşabilirsin.
+
 </details>
 
 <details>
 <summary><b>Eski .minecraft dünyalarımı ve sunucularımı aktarabilir miyim?</b></summary>
-<br />
-Evet. Launcher içindeki veri aktarımı aracıyla mevcut <code>.minecraft</code> klasöründeki dünyaları, sunucuları, kaynak paketlerini ve ekran görüntülerini tek tıkla yeni profiline taşıyabilirsin.
+
+Evet. Launcher içindeki veri aktarımı aracıyla mevcut `.minecraft` klasöründeki dünyaları, sunucuları, kaynak paketlerini ve ekran görüntülerini tek tıkla yeni profiline taşıyabilirsin.
+
 </details>
 
 <details>
 <summary><b>Hata buldum veya önerim var, nereye yazmalıyım?</b></summary>
-<br />
-<a href="https://github.com/emirhanuzgun/danteclient-web/issues">Issues</a> sekmesinden yeni bir kayıt açabilirsin. Çökme durumlarında çökme analizcisindeki özeti eklemen çözümü hızlandırır.
+
+[Issues](https://github.com/emirhanuzgun/danteclient-web/issues) sekmesinden yeni bir kayıt açabilirsin. Çökme durumlarında çökme analizcisindeki özeti eklemen çözümü hızlandırır.
+
 </details>
 
 ---
